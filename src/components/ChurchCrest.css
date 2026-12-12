@@ -1,0 +1,11 @@
+.church-crest {
+  display: block;
+  width: auto;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.church-crest--dark {
+  filter: drop-shadow(0 4px 14px rgba(28, 26, 31, 0.38))
+    drop-shadow(0 0 1px rgba(247, 243, 239, 0.45));
+}

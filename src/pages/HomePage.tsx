@@ -79,7 +79,7 @@ export function HomePage() {
       <section className="hero" aria-labelledby="home-hero-heading">
         <div className="container">
           <div className="hero__inner">
-            <ChurchCrest variant="dark" size={88} className="hero__crest" />
+            <ChurchCrest variant="dark" size={132} className="hero__crest" />
             <span className="hero__eyebrow">
               {churchInfo.brandTheme} · {churchInfo.tagline}
             </span>

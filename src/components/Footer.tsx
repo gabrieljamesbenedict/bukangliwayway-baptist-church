@@ -13,7 +13,7 @@ export function Footer() {
         <div className="footer__grid">
           <div>
             <div className="footer__brand">
-              <ChurchCrest variant="dark" size={46} />
+              <ChurchCrest variant="dark" size={56} />
               <div>
                 <h2 className="footer__name">{churchInfo.name}</h2>
                 <div className="footer__theme">{churchInfo.brandTheme}</div>

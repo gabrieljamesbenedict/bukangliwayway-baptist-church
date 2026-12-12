@@ -56,7 +56,7 @@ export function Navbar() {
     <header className="navbar">
       <div className="container navbar__inner">
         <Link to="/" className="navbar__brand" aria-label={`${churchInfo.name} — Home`}>
-          <ChurchCrest variant="light" size={44} className="navbar__crest" />
+          <ChurchCrest variant="light" size={50} className="navbar__crest" />
           <span className="navbar__brand-text">
             <span className="navbar__title">Bukangliwayway Baptist Church</span>
             <span className="navbar__tagline">{churchInfo.brandTheme}</span>

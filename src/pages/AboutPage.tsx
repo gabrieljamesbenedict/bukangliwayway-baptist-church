@@ -25,7 +25,7 @@ export function AboutPage() {
         <div className="container">
           <div className="about-mission">
             <div className="about-mission__visual">
-              <ChurchCrest variant="dark" size={112} />
+              <ChurchCrest variant="dark" size={140} />
               <h2 className="about-mission__theme-title">{churchInfo.brandTheme}</h2>
               <p className="about-mission__theme-verse">
                 “{churchInfo.scriptures.main.verse}”

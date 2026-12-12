@@ -56,4 +56,5 @@ Blueprint and implementation checklist based on [docs/bukangliwayway_baptist_chu
 - [x] Run `npm run build` and verify zero TypeScript (`tsc`) or Vite bundling errors.
 - [x] Test responsive layouts (mobile `< 768px`, tablet, desktop), mobile drawer keyboard/escape handling, filter/search combinations, and click-to-load YouTube embed.
 - [x] Verify all external links use `target="_blank" rel="noopener noreferrer"`.
-- [ ] *(Future / Admin Follow-up)* Replace inline SVG crest placeholder with official `logo-light` / `logo-dark` assets, fill in the 14 pending YouTube playlist URLs, and confirm exact street address and weekly worship service times.
+- [x] Replace inline SVG crest placeholder with official `logo-black-outline.png` / `logo-orange-outline.png` assets and official `favicon.png` / `apple-touch-icon.png`.
+- [ ] *(Future / Admin Follow-up)* Fill in the 14 pending YouTube playlist URLs, and confirm exact street address and weekly worship service times.
