@@ -30,11 +30,10 @@ export const churchInfo = {
   location:
     'Blk 25 Lot 29 J. Vickers St., Katarungan Village, Muntinlupa City, Philippines',
   locationNote:
-    'Located in Katarungan Village, Muntinlupa City, Metro Manila. Please verify exact street directions and weekly gathering announcements with the church office.',
+    'Join us in person at Katarungan Village, Muntinlupa City, Metro Manila.',
   worshipSchedule: {
-    status: 'To be confirmed',
-    note: 'Weekly worship service schedules, prayer meetings, and special fellowship times are currently being confirmed. Please visit our official Facebook page for the latest weekly announcements and updates.',
-    facebookUrl: 'https://www.facebook.com/BukangliwaywayBaptistChurch',
+    status: 'Every Sunday · 9:00 AM',
+    note: 'Sunday Worship Service is held every Sunday at 9:00 AM. All are welcome to worship and fellowship with us.',
   },
   socials: [
     {

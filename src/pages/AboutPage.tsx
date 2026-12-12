@@ -1,11 +1,9 @@
-import { Clock, ExternalLink, Facebook, MapPin, Youtube } from 'lucide-react';
+import { Clock, MapPin } from 'lucide-react';
 import { ChurchCrest } from '../components/ChurchCrest';
 import { churchInfo } from '../data/churchInfo';
 import './AboutPage.css';
 
 export function AboutPage() {
-  const coreScriptures = Object.values(churchInfo.scriptures);
-
   return (
     <>
       <section className="page-banner" aria-labelledby="about-page-heading">
@@ -89,35 +87,12 @@ export function AboutPage() {
         </div>
       </section>
 
-      {/* Core Scripture References */}
-      <section className="section" aria-labelledby="scriptures-heading">
-        <div className="container">
-          <div className="section-header">
-            <span className="section-eyebrow">Scriptural Anchors</span>
-            <h2 id="scriptures-heading">Foundational Verses</h2>
-            <p className="section-subtitle">
-              God’s promises of steadfast love, faith, and daily mercy guide our
-              church life and ministry.
-            </p>
-          </div>
-
-          <div className="scriptures-grid">
-            {coreScriptures.map((item) => (
-              <blockquote key={item.reference} className="scripture-card">
-                <p className="scripture-card__verse">“{item.verse}”</p>
-                <footer className="scripture-card__ref">— {item.reference}</footer>
-              </blockquote>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Location, Worship Schedule & Socials */}
-      <section className="section section--alt" aria-labelledby="visit-heading">
+      {/* Location & Worship Schedule */}
+      <section className="section" aria-labelledby="visit-heading">
         <div className="container">
           <div className="section-header">
             <span className="section-eyebrow">Plan a Visit</span>
-            <h2 id="visit-heading">Location, Schedule &amp; Channels</h2>
+            <h2 id="visit-heading">Location &amp; Worship Schedule</h2>
           </div>
 
           <div className="visit-grid">
@@ -132,25 +107,6 @@ export function AboutPage() {
                 <p className="visit-card__address">{churchInfo.location}</p>
                 <p className="visit-card__note">{churchInfo.locationNote}</p>
               </div>
-              <div className="social-links-row">
-                {churchInfo.socials.map((social) => (
-                  <a
-                    key={social.platform}
-                    href={social.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn btn--outline"
-                  >
-                    {social.platform === 'YouTube' ? (
-                      <Youtube size={16} aria-hidden="true" />
-                    ) : (
-                      <Facebook size={16} aria-hidden="true" />
-                    )}
-                    <span>{social.platform}</span>
-                    <ExternalLink size={14} aria-hidden="true" />
-                  </a>
-                ))}
-              </div>
             </article>
 
             <article className="visit-card">
@@ -158,25 +114,13 @@ export function AboutPage() {
                 <span className="visit-card__icon" aria-hidden="true">
                   <Clock size={20} />
                 </span>
-                <h3 className="visit-card__title">Worship Service Schedule</h3>
+                <h3 className="visit-card__title">Sunday Worship Service</h3>
               </div>
               <span className="schedule-badge">
                 <Clock size={13} aria-hidden="true" />
                 <span>{churchInfo.worshipSchedule.status}</span>
               </span>
               <p className="visit-card__note">{churchInfo.worshipSchedule.note}</p>
-              <div className="social-links-row">
-                <a
-                  href={churchInfo.worshipSchedule.facebookUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn--primary"
-                >
-                  <Facebook size={16} aria-hidden="true" />
-                  <span>Check Weekly Updates on Facebook</span>
-                  <ExternalLink size={15} aria-hidden="true" />
-                </a>
-              </div>
             </article>
           </div>
         </div>
