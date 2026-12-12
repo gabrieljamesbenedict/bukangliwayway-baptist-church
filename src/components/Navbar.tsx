@@ -59,7 +59,6 @@ export function Navbar() {
           <ChurchCrest variant="light" size={50} className="navbar__crest" />
           <span className="navbar__brand-text">
             <span className="navbar__title">Bukangliwayway Baptist Church</span>
-            <span className="navbar__tagline">{churchInfo.brandTheme}</span>
           </span>
         </Link>
 
@@ -141,10 +140,7 @@ export function Navbar() {
             </nav>
 
             <div className="navbar__drawer-footer">
-              <div>{churchInfo.brandTheme}</div>
-              <div className="navbar__drawer-verse">
-                {churchInfo.scriptures.main.reference}
-              </div>
+              <div>{churchInfo.name}</div>
             </div>
           </div>
         </>
