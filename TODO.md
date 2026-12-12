@@ -57,4 +57,18 @@ Blueprint and implementation checklist based on [docs/bukangliwayway_baptist_chu
 - [x] Test responsive layouts (mobile `< 768px`, tablet, desktop), mobile drawer keyboard/escape handling, filter/search combinations, and click-to-load YouTube embed.
 - [x] Verify all external links use `target="_blank" rel="noopener noreferrer"`.
 - [x] Replace inline SVG crest placeholder with official `logo-black-outline.png` / `logo-orange-outline.png` assets and official `favicon.png` / `apple-touch-icon.png`.
-- [ ] *(Future / Admin Follow-up)* Fill in the 14 pending YouTube playlist URLs, and confirm exact street address and weekly worship service times.
+- [x] Confirm church street address (`Blk 25 Lot 29 J. Vickers St., Katarungan Village, Muntinlupa City, Philippines`) and Sunday Worship Service time (`Every Sunday, 9:00 AM`).
+- [ ] *(Future / Admin Follow-up)* Fill in the 14 pending YouTube playlist URLs (`hasVerifiedUrl: false`).
+- [ ] *(Upcoming)* Add the full **Weekly & Monthly Schedule** section to the website:
+  - **Weekly Schedule:**
+    - Tuesdays, 7:30 PM — Young Pro Fellowship (online)
+    - Wednesdays, 6:00 PM — Council Meeting / Bible Study (online)
+    - Thursdays, 7:00 PM — Women's & Men's League Fellowship (online)
+    - Fridays, 8:00 PM — Youth Fellowship (online)
+    - Saturdays, 9:00 AM — Praise Team Rehearsal
+    - Saturdays, 2:00 PM — Prayer Meeting
+    - Sundays, 9:00 AM — Worship Service
+    - After Worship Service, except 1st Sunday — Sunday School
+  - **Monthly Schedule:**
+    - Every other 3rd Sunday (Alternate Schedule) — Youth & Young Pro Fellowship / Women's League Fellowship
+    - Every 4th Sunday — Bible Connect Leaders' Meeting
